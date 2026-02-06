@@ -1,0 +1,24 @@
+#define DELAY_VALUE_FAST   40
+#define DELTA_VALUE_SLOW   120
+
+enum FASI {ALBA, GIORNO, SERA, NOTTE, END_FASI};
+
+String fasi[4] = {"ALBA", "GIORNO", "SERA", "NOTTE"};
+
+#define BLINK_STELLE 40
+
+#define BLU_START_ALBA  255
+//#define BLU_END_ALBA  0
+#define BLU_END_SERA  60
+
+//#define BIANCHE_START_ALBA  0
+#define BIANCHE_END_ALBA  128
+#define BIANCHE_END_GIORNO  255
+#define BIANCHE_END_SERA 40
+
+//#define GIALLE_START_ALBA 0
+#define GIALLE_END_ALBA 180
+//#define GIALLE_END_GIORNO 0
+#define GIALLE_END_SERA 200
+
+#define LUCE_OFF  0
